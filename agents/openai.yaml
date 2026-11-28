@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文课程笔记"
+  short_description: "从课堂讲义和转写，或仅从转写，制作可独立学习的详细中文笔记"
+  default_prompt: "使用 $course-notes-zh 根据我提供的课程材料制作详细的简体中文笔记。"
